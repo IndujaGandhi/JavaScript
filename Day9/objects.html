@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Objects</title>
+</head>
+<body>
+    <script>
+        let student ={
+            name : "Gopal",
+            age : 22,
+            course : "Java"
+        };
+        console.log(student.name);
+        console.log(student.age);
+
+        let employee = {
+            name : "Jack",
+            salary : 45000,
+            show : function(){
+                console.log(this.name);
+                console.log(this.salary);
+            }
+        };
+        employee.show();
+
+        function Car(brand , color){
+            this.brand = brand;
+            this.color = color;
+        }
+        let c1 = new Car("BMW" , "Black");
+        console.log(c1);
+       
+    </script>
+</body>
+</html>

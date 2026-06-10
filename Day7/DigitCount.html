@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counting digit in a number</title>
+</head>
+<body>
+    <script>
+        let num = prompt("Enter a number:");
+        let number= num;
+        let count = 0;
+        while(num>0){
+            num = (num - (num%10))/10;
+            count++;
+        }
+        console.log("The number of digits in " + number + " is :" + count);
+    </script>
+</body>
+</html>

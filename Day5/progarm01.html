@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>JavaScript Loops and Jump Statements</title>
+
+    <style>
+
+        body{
+            background-color: lightblue;
+            font-family: 'Times New Roman', Times, serif;
+            margin: 20px;
+        }
+
+        h1{
+            color: darkblue;
+            text-align: center;
+        }
+
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .box{
+            background-color: white;
+            border: 2px solid darkblue;
+            width: 250px;
+            padding: 15px;
+            border-radius: 10px;
+            transition: 0.5s;
+        }
+        .box:hover{
+             transform: translateY(-10px) scale(1);
+             box-shadow: 0px 5px 15px gray;
+             background-color: aliceblue;
+        }
+
+        h2{
+            color: darkslateblue;
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Loops and Jump Statements</h1>
+
+    <div class="container">
+
+        <div class="box" id="forLoop"></div>
+
+        <div class="box" id="whileLoop"></div>
+
+        <div class="box" id="doWhileLoop"></div>
+
+        <div class="box" id="breakStatement"></div>
+
+        <div class="box" id="continueStatement"></div>
+
+        <div class="box" id="combinedExample"></div>
+
+    </div>
+
+    <script>
+        let forData = "<h2>For Loop</h2>";
+        for(let i = 1; i <= 5; i++)
+        {
+            forData += "Number: " + i + "<br>";
+        }
+        document.getElementById("forLoop").innerHTML = forData;
+
+        let whileData = "<h2>While Loop</h2>";
+        let a = 1;
+        while(a <= 5)
+        {
+            whileData += "Value: " + a + "<br>";
+            a++;
+        }
+        document.getElementById("whileLoop").innerHTML = whileData;
+
+        let doData = "<h2>Do While Loop</h2>";
+        let b = 1;
+        do
+        {
+            doData += "Count: " + b + "<br>";
+            b++;
+        }
+        while(b <= 5);
+        document.getElementById("doWhileLoop").innerHTML = doData;
+
+        let breakData = "<h2>Break Statement</h2>";
+        for(let x = 1; x <= 10; x++)
+        {
+            if(x == 6)
+            {
+                break;
+            }
+            breakData += x + "<br>";
+        }
+        document.getElementById("breakStatement").innerHTML = breakData;
+
+        let continueData = "<h2>Continue Statement</h2>";
+        for(let y = 1; y <= 10; y++)
+        {
+            if(y == 5)
+            {
+                continue;
+            }
+            continueData += y + "<br>";
+        }
+        document.getElementById("continueStatement").innerHTML = continueData;
+        
+        let combinedData = "<h2>Combined Example</h2>";
+        for(let z = 1; z <= 10; z++)
+        {
+            if(z % 2 == 0)
+            {
+                continue;
+            }
+            if(z == 9)
+            {
+                break;
+            }
+            combinedData += "Odd Number: " + z + "<br>";
+        }
+        document.getElementById("combinedExample").innerHTML = combinedData;
+        console.log("Program Executed Successfully");
+
+    </script>
+
+</body>
+</html>

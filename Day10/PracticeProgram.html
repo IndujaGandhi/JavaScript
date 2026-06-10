@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Questions</title>
+</head>
+<body>
+    <script>//1
+        let str = "programming";
+        let result = [...new Set(str)].join('');
+        console.log(result);
+//2
+        let arr1 = [1,2,3];
+        let arr2 = [3,4,5];
+        let union = [...new Set([...arr1,...arr2])];
+        console.log(union);
+//3
+        let arr3 = [1,2,3,4,5];
+        let arr4 = [4,5,6,7,8];
+        let intersection = arr1.filter(x => arr2.includes(x));
+        console.log(intersection);
+//4
+        let words = ["apple", "banana", "apple", "orange"];
+        let map = new Map();
+        for (let word of words) {
+          map.set(word, (map.get(word) || 0) + 1);}
+        console.log(map);
+//5
+        let map2 = new Map([["A", 1],["B", 2]]);
+        let reversed = new Map([...map2].map(([key, value]) => [value, key]));       
+        console.log(reversed);
+//6
+        let map1 = new Map([["A", 1]]);
+        let map3 = new Map([["B", 2]]);
+        let merged = new Map([...map1, ...map3]);
+        console.log(merged);     
+//7
+        let map4 = new Map([["A", 3],["B", 1],["C", 2]]);
+        let sorted = new Map(  [...map4].sort((a, b) => a[1] - b[1]));
+        console.log(sorted);
+//8
+       let arr = [1, 2, 3, 2, 4, 1];
+       let seen = new Set();
+       let duplicates = new Set();
+       for (let num of arr) {
+           if (seen.has(num)) { duplicates.add(num); }
+           else { seen.add(num); }    }
+       console.log([...duplicates]);    
+    </script>
+</body>
+</html>

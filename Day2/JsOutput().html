@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Output Methods</title>
+</head>
+<body>
+<h1>JavaScript Output Methods Demo</h1>
+    <p id="demo">Click the buttons below</p>
+    <button onclick="useInnerHTML()">innerHTML</button>
+    <button onclick="useInnerText()">innerText</button>
+    <button onclick="useDocumentWrite()">document.write()</button>
+    <button onclick="useWrite()">write()</button>
+    <button onclick="showAlert()">window.alert()</button>
+    <button onclick="showConsole()">console.log()</button>
+    <button onclick="printPage()">window.print()</button>
+    <script>
+        function useInnerHTML() {
+            document.getElementById("demo").innerHTML =
+            "<b>Text changed using innerHTML</b>";
+        }  
+        function useInnerText() {
+            document.getElementById("demo").innerText =
+            "Text changed using innerText";
+        }  
+        function useDocumentWrite() {
+            document.write("Output using document.write()");
+        }
+        function useWrite() {
+            document.write("Output using write()");
+        }
+
+        function showAlert() {
+            window.alert("This is an alert box");
+        }    
+        function showConsole() {
+            console.log("Message displayed in console");
+        }
+        function printPage() {
+            window.print();
+        }
+    </script>
+</body>
+</html>

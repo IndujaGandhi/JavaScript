@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Check</title>
+</head>
+<body>
+    <script>
+        let username = prompt("Enter your username:");
+        let password = prompt("Enter your password:");
+        let username1 = prompt("Re-enter your username:");
+        let password1 = prompt("Re-enter your password:");
+        if(username === username1 && password === password1){
+            console.log("Login successful!");
+        }else{
+            console.log("Invalid username or password. Please try again.");
+        }
+    </script>
+</body>
+</html>

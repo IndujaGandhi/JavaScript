@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let str1 = prompt("Enter a string:");
+        console.log("Length of the string: " + str1.length);
+        console.log("Uppercase: " + str1.toUpperCase());
+        console.log("Lowercase: " + str1.toLowerCase());
+
+        
+        let rev = ""; 
+        for(let i = str1.length -1 ; i >=0 ; i--){
+            rev += str1[i];
+        }
+        console.log("Reversed string: " + rev);
+
+        let count = 0;
+        for(let i = 0; i < str1.length; i++){
+            let ch = str1[i].toLowerCase();
+            if(ch === 'a' || ch === 'e' || ch === 'i' || ch === 'o' || ch === 'u'){
+                count++;
+            }
+        }
+        console.log("Number of vowels: " + count);
+
+          
+        if(str1.toLowerCase() === rev.toLowerCase()){
+            console.log("The string is a palindrome.");
+        } else {
+            console.log("The string is not a palindrome.");
+        }
+
+        
+        console.log("First character: " + str1[0]);
+
+        let str2 = "Programming language";
+        let newStr = str1.replace(str2, str1);
+        console.log("New string: " + newStr);
+        
+       
+        let sentence = "Hello World! Welcome to JavaScript.";
+        let words = sentence.split(" ");
+        console.log("Words in the sentence: " + words);
+
+        
+        if(str1.startsWith("Java")){
+            console.log("The string starts with 'Java'.");
+        } else {
+            console.log("The string does not start with 'Java'.");
+        }
+
+    </script>
+</body>
+</html>

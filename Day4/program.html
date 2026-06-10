@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>JavaScript Operators and If Else</title>
+    <style>
+        body{
+            background-color: lightsalmon;
+            text-align: justify;
+            font-family: 'Times New Roman', Times, serif;
+            font-display: auto;
+            margin: 20px;
+        }
+        h1{
+            font-family: 'Times New Roman', Times, serif;
+            color: darkred;
+            text-align: center;
+        }
+        h2{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: firebrick;
+            text-align: left;
+        }
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        .box{
+            background-color: antiquewhite;
+            width: 200px;
+            padding: 10px;
+            border-radius: 10px;
+            margin: 10px;
+            transition: all 0.3s ease;
+        }
+        .box:hover{
+            background-color: burlywood;
+            transform: translate(-10px) scale(1);
+            box-shadow: 0px 5px 15px gray;
+        }
+        </style>
+</head>
+<body>
+    <center>
+        <h1>JavaScript Operators & If Else </h1>
+    </center>
+    <div class="container">
+        <div class="box" id="Arithmethic"></div>
+        <div class="box" id="Assignment"></div>
+        <div class="box" id="Comparison"></div>
+        <div class="box" id="IfCondi"></div>
+        <div class="box" id="IfElseCondi"></div> 
+        <div class="box" id="TernaryOperator"></div>
+        <div class="box" id="SwitchStatement"></div>
+        <div class="box" id="Boolean"></div>
+        <div class="box" id="LogicalOperators"></div>
+    </div>
+    <script>     
+        let a = 20;
+        let b = 10;
+        let arithmethic = "<h2>Arithmetic Operators</h2>";
+        arithmethic += "Addition: " + (a + b) + "<br>";
+        arithmethic += "Subtraction: " + (a - b) + "<br>";
+        arithmethic += "Multiplication: " + (a * b) + "<br>";
+        arithmethic += "Division: " + (a / b) + "<br>";
+        arithmethic += "Modulus: " + (a % b) + "<br><br>";
+        document.getElementById("Arithmethic").innerHTML = arithmethic;
+   
+        let x = 5;
+        x += 5;
+        let assignment = "<h2>Assignment Operator</h2>";
+        assignment += "Value after += : " + x + "<br><br>";
+        document.getElementById("Assignment").innerHTML = assignment;
+
+        let comparison = "<h2>Comparison Operators</h2>";
+        comparison += "a > b : " + (a > b) + "<br>";
+        comparison += "a < b : " + (a < b) + "<br>";
+        comparison += "a == b : " + (a == b) + "<br>";
+        comparison += "a != b : " + (a != b) + "<br><br>";
+        document.getElementById("Comparison").innerHTML = comparison;
+
+        let ifcondi = ("<h2>If Condition</h2>");
+        if(a > b)
+        {
+            ifcondi += "a is greater than b<br><br>";
+        }
+        document.getElementById("IfCondi").innerHTML = ifcondi;
+       
+        let ifelsecondi = ("<h2>If Else Condition</h2>");
+        let age = 18;
+        if(age >= 18)
+        {
+            ifelsecondi += "Eligible to vote<br><br>";
+        }
+        else
+        {
+            ifelsecondi += "Not eligible to vote<br><br>";
+        }
+        document.getElementById("IfElseCondi").innerHTML = ifelsecondi;
+
+        let ternaryOperator = ("<h2>Ternary Operator</h2>");
+        let result = (age >= 18) ? "Adult" : "Minor";
+        ternaryOperator += "Result: " + result + "<br><br>";
+        document.getElementById("TernaryOperator").innerHTML = ternaryOperator; 
+     
+        let switchStatement = ("<h2>Switch Statement</h2>");
+        let day = 2;
+        switch(day)
+        {
+            case 1:
+                switchStatement += "Monday";
+                break;
+            case 2:
+                switchStatement += "Tuesday";
+                break;
+            case 3:
+                switchStatement += "Wednesday";
+                break;
+            default:
+                switchStatement += "Invalid Day";
+        }
+        document.getElementById("SwitchStatement").innerHTML = switchStatement;
+
+        let boolean = ("<h2>Boolean</h2>");
+        let isStudent = true;
+        boolean += "Is Student: " + isStudent + "<br><br>";
+        document.getElementById("Boolean").innerHTML = boolean;
+
+        let logicalOperators = ("<h2>Logical Operators</h2>");
+        let m = 15;
+        let n = 20;
+        logicalOperators += "(m < n && n > 10) : " + (m < n && n > 10) + "<br>";
+        logicalOperators += "(m > n || n > 10) : " + (m > n || n > 10) + "<br>";
+        logicalOperators += "!(m < n) : " + !(m < n) + "<br><br>";
+        document.getElementById("LogicalOperators").innerHTML = logicalOperators;
+    </script>
+</body>
+</html>
